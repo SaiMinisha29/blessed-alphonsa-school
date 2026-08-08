@@ -1,0 +1,1 @@
+export default function NotFound(){return <main style={{padding:'10vh 24px',textAlign:'center'}}><h1 style={{fontSize:64}}>Page not found</h1><p>The page may have moved or is awaiting publication.</p><a href="/" style={{textDecoration:'underline'}}>Return to Welcome</a></main>}

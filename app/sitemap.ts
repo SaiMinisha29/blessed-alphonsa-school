@@ -1,0 +1,2 @@
+import type { MetadataRoute } from 'next';
+export default function sitemap():MetadataRoute.Sitemap{const base='https://blessed-alphonsa-school.yeswanthsaimahesh71.chatgpt.site';return ['','about','academics','iit-foundation','learning-outcomes','kindergarten','student-life','library','admissions','events','alumni','careers','services','contact','highlights'].map(x=>({url:`${base}/${x}`,lastModified:new Date()}))}
